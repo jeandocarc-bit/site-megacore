@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" width="520" height="110">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f66"/><stop offset="1" stop-color="#2f6bff"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(5 5)">
+    <path fill="url(#g)" d="M0 0H24L50 38L76 0H100V100H78V42L50 82L22 42V100H0Z"/>
+    <path d="M46 70V90H66" fill="none" stroke="#ff6a13" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="46" cy="70" r="6" fill="#ff6a13"/><circle cx="66" cy="90" r="6" fill="#ff6a13"/>
+  </g>
+  <text x="130" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="3" fill="#0b1f66">MEGACORE</text>
+  <rect x="132" y="84" width="22" height="4" rx="2" fill="#ff6a13"/>
+  <text x="164" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#5b6275">Solução em T.I</text>
+</svg>
