@@ -17,4 +17,4 @@ O site publicado atualiza sozinho em 1 ou 2 minutos.
 
 - WhatsApp / celular: (19) 99257-1848
 - Telefone: (19) 2144-4273
-- E-mail: contato@megacoreinformatica.com.br
+- E-mail: comercial@megacoreinformatica.com.br
