@@ -1,4 +1,4 @@
-# Site Megacore Informática
+# Site Megacore 
 
 Site da Megacore Informática (www.megacoreinformatica.com.br).
 
