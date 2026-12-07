@@ -1,6 +1,6 @@
 # Site Megacore 
 
-Site da Megacore Informática (www.megacoreinformatica.com.br).
+Site da Megacore (www.megacoreinformatica.com.br).
 
 É um site estático: todo o conteúdo está no arquivo index.html, e o logo está em logo.svg.
 
