@@ -1,6 +1,6 @@
 # Site Megacore 
 
-Site da Megacore (www.megacoreinformatica.com.br).
+Site da Megacore (www.megacoreti.com.br).
 
 É um site estático: todo o conteúdo está no arquivo index.html, e o logo está em logo.svg.
 
@@ -17,4 +17,4 @@ O site publicado atualiza sozinho em 1 ou 2 minutos.
 
 - WhatsApp / celular: (19) 99145-8859
 - Telefone: (19) 2144-4273
-- E-mail: comercial@megacoreinformatica.com.br
+- E-mail: comercial@megacoreti.com.br
